@@ -1,0 +1,5 @@
+node_modules
+dist
+.env.local
+# Private planning notes: kept on this machine only.
+plan.md
